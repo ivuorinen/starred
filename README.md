@@ -1461,7 +1461,7 @@ A collection of awesome things.
 - [eras/midihidi](https://github.com/eras/midihidi) - Convert MIDI input to linux evdev input with uinput and Jack
 - [eza-community/eza](https://github.com/eza-community/eza) - A modern alternative to ls
 - [fallow-rs/fallow](https://github.com/fallow-rs/fallow) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
-- [fcwu/docker-ubuntu-vnc-desktop](https://github.com/fcwu/docker-ubuntu-vnc-desktop) - A Docker image to provide web VNC interface to access Ubuntu LXDE/LxQT desktop environment.
+- [fcwu/docker-ubuntu-vnc-desktop](https://github.com/fcwu/docker-ubuntu-vnc-desktop) - docker-ubuntu-vnc-desktop is a Docker image to provide web VNC interface to access an Ubuntu or Debian desktop: Xfce, or GNOME with the Ubuntu look
 - [felipefdl/warm-burnout](https://github.com/felipefdl/warm-burnout) - Mostly warm, WCAG-audited color theme suite with one cool type accent. For developers who are already burned out but still have deadlines.
 - [fujiapple852/trippy](https://github.com/fujiapple852/trippy) - A network diagnostic tool 
 - [fwdai/rowel](https://github.com/fwdai/rowel) - An on-device encrypted vault for your sensitive data: a local-first secrets and password manager that AI agents can use without seeing your keys.
